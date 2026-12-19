@@ -22,6 +22,7 @@ The same layout works with any agent that understands the `skills/<name>/SKILL.m
 | Skill | What it does |
 | --- | --- |
 | [`mergequeue-pr-triage`](skills/mergequeue-pr-triage/) | Diagnose why a pull request hasn't merged yet in the Trunk Merge Queue, with a verdict, evidence, and next steps. Read-only. |
+| [`mergequeue-resolve-conflict`](skills/mergequeue-resolve-conflict/) | Assess whether a conflicting PR ahead will merge. Wait or, when authorized, resolve and requeue the affected PR. |
 
 ## Design principles
 
